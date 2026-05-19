@@ -149,6 +149,11 @@ activemq-data/
 
 # Environments
 .env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
 .envrc
 .venv
 env/
@@ -156,6 +161,13 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Palawan Finance — runtime data trees (real receipts, staged JSON,
+# OCR raw text, logs, error dumps). NEVER commit these.
+AI_Staging/
+Receipts_Attachments/
+input/
+output/
 
 # Spyder project settings
 .spyderproject
